@@ -1,0 +1,28 @@
+{
+  "name": "stylevault",
+  "version": "1.0.0",
+  "description": "AI-Powered Digital Wardrobe and Virtual Styling Platform",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "keywords": [
+    "wardrobe",
+    "fashion",
+    "ai",
+    "virtual-try-on",
+    "react",
+    "nodejs",
+    "mongodb"
+  ],
+  "author": "Final Year BCA Student",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
